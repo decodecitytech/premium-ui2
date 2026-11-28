@@ -56,9 +56,9 @@ export function Footer() {
     <footer className="bg-[#121212] text-white">
       <div className="vektor-container">
         {/* Container Border Box */}
-        <div className="border-x border-white/12 pt-16 md:pt-20">
+        <div className="border-x border-white/12 pt-12 md:pt-20">
           {/* Top Split Grid */}
-          <div className="border-y border-white/12 px-5 md:px-8 py-10 grid grid-cols-1 lg:grid-cols-[1fr_1.45fr] gap-12 lg:gap-24 xl:gap-48">
+          <div className="border-y border-white/12 px-5 md:px-8 py-8 md:py-10 grid grid-cols-1 lg:grid-cols-[1fr_1.45fr] gap-10 lg:gap-24 xl:gap-48">
             {/* Left Brand & Newsletter */}
             <div className="flex flex-col justify-between gap-8 max-w-[400px]">
               <div className="flex flex-col gap-5">
@@ -143,7 +143,7 @@ export function Footer() {
           </div>
 
           {/* Bottom Copyright Bar */}
-          <div className="px-5 py-5 flex flex-col sm:flex-row items-center justify-between gap-4 text-[14px] text-white/60">
+          <div className="px-5 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-[13px] sm:text-[14px] text-center sm:text-left text-white/60">
             <p>
               {BRAND.year} {BRAND.name} Studio. All rights reserved. Crafted in
               Next.js &amp; GSAP.

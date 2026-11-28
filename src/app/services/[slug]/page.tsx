@@ -36,7 +36,7 @@ export default async function ServiceDetailPage({
   return (
     <main className="bg-[#f2f2f2]">
       {/* Centered Service Hero */}
-      <header className="pt-36 md:pt-44 pb-16">
+      <header className="pt-28 md:pt-44 pb-12 md:pb-16">
         <div className="vektor-container">
           <div className="text-center max-w-[680px] mx-auto mb-14">
             <span className="inline-block font-mono text-[13px] uppercase text-[#f84022] mb-4">

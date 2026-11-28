@@ -6,14 +6,14 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 
 export function PricingSection() {
   return (
-    <section className="bg-[#f2f2f2] py-24 md:py-[120px]">
+    <section className="bg-[#f2f2f2] py-16 md:py-[120px]">
       <div className="vektor-container">
         <SectionHeader
           icon={<Tag className="w-4 h-4" />}
           caption="SIMPLE PRICING"
         />
 
-        <h2 className="text-[34px] sm:text-[42px] md:text-[48px] leading-[1.16] tracking-[-0.02em] font-medium text-[#252424] text-center max-w-[480px] mx-auto mb-14 md:mb-20">
+        <h2 className="text-[30px] sm:text-[42px] md:text-[48px] leading-[1.16] tracking-[-0.02em] font-medium text-[#252424] text-center max-w-[480px] mx-auto mb-10 md:mb-20">
           Good work starts with the right investment.
         </h2>
 
@@ -21,9 +21,9 @@ export function PricingSection() {
           {PRICING_TIERS.map((tier) => (
             <div
               key={tier.id}
-              className="bg-white border border-[#ececec] rounded-[12px] p-7 sm:p-10 flex flex-col justify-between"
+              className="bg-white border border-[#ececec] rounded-[12px] p-6 sm:p-10 flex flex-col justify-between"
             >
-              <div className="grid grid-cols-1 md:grid-cols-[1.15fr_1fr] gap-8 md:gap-12 mb-10">
+              <div className="grid grid-cols-1 md:grid-cols-[1.15fr_1fr] gap-6 md:gap-12 mb-8 md:mb-10">
                 <div className="flex flex-col justify-between gap-8">
                   <div>
                     <span className="inline-flex items-center justify-center w-9 h-9 rounded-[6px] bg-[#f84022]/10 text-[#f84022] mb-5">

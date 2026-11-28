@@ -59,9 +59,9 @@ export default function ProjectsPage() {
 
   return (
     <main className="bg-[#f2f2f2]">
-      <header className="pt-36 md:pt-44 pb-16">
+      <header className="pt-28 md:pt-44 pb-10 md:pb-16">
         <div className="vektor-container">
-          <h1 className="text-[40px] sm:text-[48px] md:text-[52px] leading-[1.12] tracking-[-0.03em] font-medium text-[#252424] text-center max-w-[600px] mx-auto">
+          <h1 className="text-[32px] sm:text-[48px] md:text-[52px] leading-[1.14] md:leading-[1.12] tracking-[-0.03em] font-medium text-[#252424] text-center max-w-[600px] mx-auto">
             Work with something to prove, and more
           </h1>
         </div>
@@ -96,7 +96,7 @@ export default function ProjectsPage() {
                       {project.summary}
                     </p>
 
-                    <div className="mt-6 grid grid-cols-2 gap-6">
+                    <div className="mt-5 md:mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                       <div>
                         <span className="block font-mono text-[12px] uppercase text-[#979797] mb-1.5">
                           SERVICE:

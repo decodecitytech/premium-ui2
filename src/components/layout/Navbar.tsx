@@ -93,11 +93,12 @@ export function Navbar() {
             </Link>
 
             <span
-              className={`relative z-10 hidden sm:block font-mono text-[13px] tracking-[-0.01em] uppercase mx-auto pl-2 ${
+              className={`relative z-10 font-mono text-[11px] sm:text-[13px] tracking-[-0.01em] uppercase mx-auto pl-2 truncate ${
                 isDarkHeroRoute ? "text-white/95" : "text-[#252424]"
               }`}
             >
-              READY TO MAKE AN IMPACT
+              <span className="sm:hidden">{BRAND.handle}</span>
+              <span className="hidden sm:inline">READY TO MAKE AN IMPACT</span>
             </span>
 
             {/* Animated 3-Line to X Hamburger Button */}
@@ -128,17 +129,44 @@ export function Navbar() {
 
           {/* 3-Column Glass / Light Mega-Dropdown */}
           <div
-            className={`mt-2 rounded-[4px] border overflow-hidden transition-all duration-400 origin-top ${
+            className={`mt-2 rounded-[4px] border transition-all duration-400 origin-top ${
               isDarkHeroRoute
-                ? "border-white/20 bg-[#121212]/88 backdrop-blur-[48px] text-white"
-                : "border-[#ececec] bg-white/95 backdrop-blur-xl text-[#252424] shadow-xl"
+                ? "border-white/20 bg-[#121212]/92 backdrop-blur-[48px] text-white"
+                : "border-[#ececec] bg-white/98 backdrop-blur-xl text-[#252424] shadow-xl"
             } ${
               open
-                ? "opacity-100 scale-y-100 translate-y-0 pointer-events-auto max-h-[82vh]"
-                : "opacity-0 scale-y-95 -translate-y-2 pointer-events-none max-h-0"
+                ? "opacity-100 scale-y-100 translate-y-0 pointer-events-auto max-h-[82vh] overflow-y-auto md:overflow-hidden"
+                : "opacity-0 scale-y-95 -translate-y-2 pointer-events-none max-h-0 overflow-hidden"
             }`}
           >
-            <div className="p-5">
+            <div className="p-4 sm:p-5">
+              {/* Mobile Quick Get In Touch Bar */}
+              <Link
+                href="/contact"
+                onClick={() => setOpenPath(null)}
+                className={`md:hidden mb-4 flex items-center justify-between gap-3 p-2.5 pr-4 rounded-[4px] border ${
+                  isDarkHeroRoute
+                    ? "bg-white/5 border-white/15 text-white"
+                    : "bg-[#f7f7f7] border-[#ececec] text-[#252424]"
+                }`}
+              >
+                <div className="flex items-center gap-3">
+                  <span className="relative w-10 h-10 rounded-[3px] overflow-hidden shrink-0">
+                    <Image
+                      src="/images/nav-avatar.jpg"
+                      alt="Contact Vektor Studio"
+                      fill
+                      sizes="40px"
+                      className="object-cover object-top"
+                    />
+                  </span>
+                  <span className="font-mono text-[12px] font-medium uppercase">
+                    GET IN TOUCH
+                  </span>
+                </div>
+                <span className="font-mono text-[11px] text-[#f84022]">→</span>
+              </Link>
+
               <div
                 className={`grid grid-cols-1 sm:grid-cols-3 border rounded-[4px] divide-y sm:divide-y-0 sm:divide-x ${
                   isDarkHeroRoute
@@ -147,11 +175,11 @@ export function Navbar() {
                 }`}
               >
                 {NAV_COLUMNS.map((col) => (
-                  <div key={col.title} className="p-4 flex flex-col gap-3">
+                  <div key={col.title} className="p-3.5 sm:p-4 flex flex-col gap-2.5 sm:gap-3">
                     <span className="font-mono text-[11px] tracking-[0.04em] uppercase text-[#f84022]">
                       {col.title}
                     </span>
-                    <ul className="flex flex-col gap-2">
+                    <ul className="grid grid-cols-2 sm:grid-cols-1 gap-x-3 gap-y-2">
                       {col.links.map((item) => {
                         const active = pathname === item.href;
                         return (
@@ -197,7 +225,7 @@ export function Navbar() {
               </div>
 
               <div
-                className={`mt-3 flex items-center justify-between font-mono text-[11px] uppercase ${
+                className={`mt-3 flex flex-wrap items-center justify-between gap-2 font-mono text-[11px] uppercase ${
                   isDarkHeroRoute ? "text-white/50" : "text-[#717171]"
                 }`}
               >

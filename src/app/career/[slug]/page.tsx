@@ -36,7 +36,7 @@ export default async function CareerDetailPage({
 
   return (
     <main className="bg-[#f2f2f2]">
-      <header className="pt-36 md:pt-44 pb-14">
+      <header className="pt-28 md:pt-44 pb-12 md:pb-14">
         <div className="vektor-container">
           <div className="text-center max-w-[700px] mx-auto mb-14">
             <div className="inline-flex items-center gap-2.5 font-mono text-[13px] uppercase text-[#717171] mb-4">

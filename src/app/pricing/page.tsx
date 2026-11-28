@@ -17,9 +17,9 @@ export const metadata: Metadata = {
 export default function PricingPage() {
   return (
     <main className="bg-[#f2f2f2]">
-      <section className="pt-36 md:pt-44 pb-12">
+      <section className="pt-28 md:pt-44 pb-12">
         <div className="vektor-container">
-          <h1 className="text-[40px] sm:text-[48px] md:text-[52px] leading-[1.12] tracking-[-0.03em] font-medium text-[#252424] text-center max-w-[520px] mx-auto mb-16">
+          <h1 className="text-[32px] sm:text-[48px] md:text-[52px] leading-[1.14] md:leading-[1.12] tracking-[-0.03em] font-medium text-[#252424] text-center max-w-[520px] mx-auto mb-10 md:mb-16">
             Good work starts with the right investment.
           </h1>
 

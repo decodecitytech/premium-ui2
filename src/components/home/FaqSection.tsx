@@ -9,16 +9,16 @@ export function FaqSection() {
   const [openId, setOpenId] = useState<string | null>(FAQS[0].id);
 
   return (
-    <section className="bg-[#f2f2f2] py-24 md:py-[140px]">
+    <section className="bg-[#f2f2f2] py-16 md:py-[140px]">
       <div className="vektor-container">
         <SectionHeader
           icon={<Zap className="w-4 h-4" />}
           caption="QUICK ANSWERS"
         />
 
-        <div className="grid grid-cols-1 lg:grid-cols-[0.8fr_1fr] gap-12 lg:gap-20 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-[0.8fr_1fr] gap-8 lg:gap-20 items-start">
           <div className="lg:sticky lg:top-28">
-            <h2 className="text-[34px] sm:text-[42px] md:text-[48px] leading-[1.16] tracking-[-0.02em] font-medium text-[#252424] max-w-[420px]">
+            <h2 className="text-[30px] sm:text-[42px] md:text-[48px] leading-[1.16] tracking-[-0.02em] font-medium text-[#252424] max-w-[420px]">
               Before we get started here&apos;s what matters
             </h2>
           </div>

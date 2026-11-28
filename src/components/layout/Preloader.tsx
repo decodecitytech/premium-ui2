@@ -46,8 +46,8 @@ export function Preloader() {
         frameRef.current,
         { width: 20, height: 20 },
         {
-          width: "21.25rem",
-          height: "21.25rem",
+          width: "min(21.25rem, 84vw)",
+          height: "min(21.25rem, 84vw)",
           duration: 0.72,
           ease: "power3.out",
         }
@@ -121,7 +121,7 @@ export function Preloader() {
       <div
         ref={frameRef}
         className="relative flex items-center justify-center bg-white"
-        style={{ width: "21.25rem", height: "21.25rem" }}
+        style={{ width: "min(21.25rem, 84vw)", height: "min(21.25rem, 84vw)" }}
       >
         {/* 4 Clockwise Animated Borders */}
         <span

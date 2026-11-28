@@ -36,7 +36,7 @@ export default async function ProjectDetailPage({
   return (
     <main className="bg-[#f2f2f2]">
       {/* Case Study Hero */}
-      <header className="pt-36 md:pt-44 pb-16">
+      <header className="pt-28 md:pt-44 pb-12 md:pb-16">
         <div className="vektor-container">
           <div className="pb-6 border-b border-[#dedede]">
             <PartnerLogoSvg

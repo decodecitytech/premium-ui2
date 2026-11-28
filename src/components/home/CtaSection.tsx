@@ -42,7 +42,7 @@ export function CtaSection() {
         />
       </div>
 
-      <div className="vektor-container relative z-10 pt-24 md:pt-28">
+      <div className="vektor-container relative z-10 pt-16 md:pt-28">
         <SectionHeader
           icon={<Send className="w-4 h-4" />}
           caption="GET STARTED NOW"
@@ -51,9 +51,9 @@ export function CtaSection() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 border-t border-white/12">
           {/* Left Narrative + Founder Glass Card */}
-          <div className="py-14 lg:py-24 lg:pr-16 flex flex-col justify-between gap-12">
+          <div className="py-10 lg:py-24 lg:pr-16 flex flex-col justify-between gap-10 lg:gap-12">
             <div>
-              <h2 className="text-[40px] sm:text-[48px] md:text-[52px] leading-[1.08] tracking-[-0.03em] font-medium text-white max-w-[460px] mb-5">
+              <h2 className="text-[34px] sm:text-[48px] md:text-[52px] leading-[1.08] tracking-[-0.03em] font-medium text-white max-w-[460px] mb-4 md:mb-5">
                 Let&apos;s make something impossible to ignore.
               </h2>
               <p className="text-[16px] leading-[24px] text-white/75 max-w-[420px]">
@@ -102,7 +102,7 @@ export function CtaSection() {
           </div>
 
           {/* Right Underline-Only Contact Form */}
-          <div className="py-14 lg:py-24 lg:pl-16 lg:border-l border-white/15 flex items-center">
+          <div className="pt-4 pb-14 lg:py-24 lg:pl-16 lg:border-l border-white/15 flex items-center">
             {submitted ? (
               <div className="w-full rounded-[12px] border border-white/20 bg-white/[0.06] backdrop-blur-md p-8 sm:p-10">
                 <CheckCircle2 className="w-9 h-9 text-[#46ca83] mb-4" />
@@ -212,7 +212,7 @@ export function CtaSection() {
                 <div className="pt-2">
                   <button
                     type="submit"
-                    className="group inline-flex items-center justify-center px-12 py-5 bg-[#f84022] hover:bg-white text-[#0d1201] hover:text-[#f84022] rounded-[4px] font-mono text-[14px] font-medium uppercase tracking-[-0.01em] transition-colors duration-300 cursor-pointer"
+                    className="group w-full sm:w-auto inline-flex items-center justify-center px-12 py-5 bg-[#f84022] hover:bg-white text-[#0d1201] hover:text-[#f84022] rounded-[4px] font-mono text-[14px] font-medium uppercase tracking-[-0.01em] transition-colors duration-300 cursor-pointer"
                   >
                     <span className="roll-text-wrap">
                       <span className="roll-text-inner">LET&apos;S TALK</span>

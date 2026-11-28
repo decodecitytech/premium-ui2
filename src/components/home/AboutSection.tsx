@@ -64,7 +64,7 @@ export function AboutSection() {
   );
 
   return (
-    <section ref={sectionRef} className="bg-[#f2f2f2] py-20 md:py-[120px]">
+    <section ref={sectionRef} className="bg-[#f2f2f2] py-16 md:py-[120px]">
       <div className="vektor-container">
         <SectionHeader
           icon={<Sparkles className="w-4 h-4" />}
@@ -74,7 +74,7 @@ export function AboutSection() {
         <div className="max-w-[996px]">
           <h2
             ref={statementRef}
-            className="text-[32px] sm:text-[38px] md:text-[44px] leading-[1.18] tracking-[-0.02em] font-medium text-black mb-10"
+            className="text-[26px] sm:text-[38px] md:text-[44px] leading-[1.22] md:leading-[1.18] tracking-[-0.02em] font-medium text-black mb-8 md:mb-10"
           >
             We&apos;re a creative digital agency shaping bold brands through
             strategy, design, technology, and meaningful digital experiences
@@ -90,18 +90,18 @@ export function AboutSection() {
 
         <div
           data-about-stats
-          className="mt-16 md:mt-20 ml-auto max-w-[560px] grid grid-cols-2 gap-x-8 md:gap-x-10 gap-y-10"
+          className="mt-12 md:mt-20 ml-auto max-w-[560px] grid grid-cols-2 gap-x-6 md:gap-x-10 gap-y-7 md:gap-y-10"
         >
           {ABOUT_STATS.map((stat) => (
             <div
               key={stat.label}
               data-about-stat
-              className="border-t border-[#dedede] pt-4 flex flex-col gap-3"
+              className="border-t border-[#dedede] pt-3.5 md:pt-4 flex flex-col gap-2 md:gap-3"
             >
-              <span className="text-[15px] leading-[22px] text-[#717171]">
+              <span className="text-[14px] md:text-[15px] leading-[20px] md:leading-[22px] text-[#717171]">
                 {stat.label}
               </span>
-              <span className="text-[42px] md:text-[52px] leading-[48px] font-medium tracking-[-0.03em] text-[#252424]">
+              <span className="text-[36px] md:text-[52px] leading-[40px] md:leading-[48px] font-medium tracking-[-0.03em] text-[#252424]">
                 {stat.value}
               </span>
             </div>

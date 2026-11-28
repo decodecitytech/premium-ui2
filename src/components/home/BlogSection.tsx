@@ -26,7 +26,7 @@ function BlogCard({ post }: { post: BlogPost }) {
       <div
         onMouseMove={handleMouseMove}
         onMouseLeave={() => setHoverPos((prev) => ({ ...prev, active: false }))}
-        className="relative h-[280px] overflow-hidden bg-[#161616]"
+        className="relative h-[230px] md:h-[280px] overflow-hidden bg-[#161616]"
       >
         <Image
           src={post.image}
@@ -37,13 +37,17 @@ function BlogCard({ post }: { post: BlogPost }) {
           className="object-cover transition-transform duration-500 ease-out group-hover:scale-110"
         />
 
+        <span className="md:hidden absolute bottom-3 right-3 z-10 px-3 py-1.5 rounded-full bg-[#f84022] text-white font-mono text-[11px] uppercase tracking-wider shadow">
+          READ →
+        </span>
+
         <span
           style={{
             left: `${hoverPos.x}%`,
             top: `${hoverPos.y}%`,
             transform: `translate(-50%, -50%) scale(${hoverPos.active ? 1 : 0})`,
           }}
-          className="pointer-events-none absolute z-10 px-4 py-2 rounded-full bg-[#f84022] text-white font-mono text-[12px] uppercase tracking-wider shadow-lg transition-transform duration-200 ease-out whitespace-nowrap"
+          className="hidden md:inline-block pointer-events-none absolute z-10 px-4 py-2 rounded-full bg-[#f84022] text-white font-mono text-[12px] uppercase tracking-wider shadow-lg transition-transform duration-200 ease-out whitespace-nowrap"
         >
           READ MORE
         </span>
@@ -68,15 +72,15 @@ export function BlogSection() {
   const featuredPosts = BLOG_POSTS.filter((p) => p.featured);
 
   return (
-    <section className="bg-[#f2f2f2] py-24 md:py-[120px]">
+    <section className="bg-[#f2f2f2] py-16 md:py-[120px]">
       <div className="vektor-container">
         <SectionHeader
           icon={<BookOpen className="w-4 h-4" />}
           caption="BLOG"
         />
 
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-14">
-          <h2 className="text-[34px] sm:text-[42px] md:text-[48px] leading-[1.16] tracking-[-0.02em] font-medium text-[#252424] max-w-[420px]">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 md:gap-8 mb-10 md:mb-14">
+          <h2 className="text-[30px] sm:text-[42px] md:text-[48px] leading-[1.16] tracking-[-0.02em] font-medium text-[#252424] max-w-[420px]">
             Ideas worth taking further every day
           </h2>
 

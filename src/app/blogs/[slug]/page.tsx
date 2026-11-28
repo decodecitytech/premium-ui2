@@ -34,11 +34,11 @@ export default async function BlogDetailPage({
 
   return (
     <main className="bg-[#f2f2f2]">
-      <article className="pt-36 md:pt-44 pb-24">
+      <article className="pt-28 md:pt-44 pb-16 md:pb-24">
         <div className="vektor-container">
-          <div className="grid grid-cols-1 lg:grid-cols-[200px_1fr] gap-12 lg:gap-20 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-[200px_1fr] gap-8 lg:gap-20 items-start">
             {/* Sticky Left Rail */}
-            <aside className="lg:sticky lg:top-28 flex flex-col justify-between gap-12 lg:gap-44">
+            <aside className="lg:sticky lg:top-28 flex flex-col justify-between gap-6 lg:gap-44">
               <RollingArrowLink
                 href="/blog"
                 label="BACK TO BLOG"

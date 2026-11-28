@@ -58,7 +58,7 @@ export function ProjectsSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative bg-[#121212] bg-square-grid-dark text-white py-24 md:py-[120px]"
+      className="relative bg-[#121212] bg-square-grid-dark text-white py-16 md:py-[120px]"
     >
       <div className="vektor-container">
         <SectionHeader
@@ -68,8 +68,8 @@ export function ProjectsSection() {
         />
 
         {/* Headline + CTA Row */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-14 md:mb-16">
-          <h2 className="text-[34px] sm:text-[42px] md:text-[48px] leading-[1.16] tracking-[-0.02em] font-medium text-white max-w-[500px]">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 md:gap-8 mb-10 md:mb-16">
+          <h2 className="text-[30px] sm:text-[42px] md:text-[48px] leading-[1.16] tracking-[-0.02em] font-medium text-white max-w-[500px]">
             Projects with real things to prove and more
           </h2>
 
@@ -92,7 +92,7 @@ export function ProjectsSection() {
             >
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-2">
                 {/* Left Info Panel */}
-                <div className="bg-[#161616] border border-white/[0.08] rounded-[12px] p-7 sm:p-10 md:p-12 flex flex-col justify-between min-h-[420px] lg:min-h-[494px]">
+                <div className="bg-[#161616] border border-white/[0.08] rounded-[12px] p-6 sm:p-10 md:p-12 flex flex-col justify-between min-h-[340px] lg:min-h-[494px]">
                   <div>
                     <div className="flex items-center justify-between gap-4 pb-5 border-b border-dashed border-white/12">
                       <div className="flex items-center gap-3">
@@ -101,16 +101,16 @@ export function ProjectsSection() {
                           className="h-6 w-auto text-white"
                         />
                       </div>
-                      <span className="font-mono text-[13px] tracking-[-0.01em] uppercase text-white/60">
+                      <span className="font-mono text-[12px] md:text-[13px] tracking-[-0.01em] uppercase text-white/60">
                         {project.date}
                       </span>
                     </div>
 
-                    <p className="mt-6 text-[16px] leading-[24px] text-white/70 pb-6 border-b border-dashed border-white/12">
+                    <p className="mt-5 md:mt-6 text-[15px] md:text-[16px] leading-[23px] md:leading-[24px] text-white/70 pb-5 md:pb-6 border-b border-dashed border-white/12">
                       {project.summary}
                     </p>
 
-                    <div className="mt-6 grid grid-cols-2 gap-6">
+                    <div className="mt-5 md:mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                       <div>
                         <span className="block font-mono text-[12px] uppercase text-white/45 mb-1.5">
                           SERVICE:
@@ -130,7 +130,7 @@ export function ProjectsSection() {
                     </div>
                   </div>
 
-                  <div className="mt-12 lg:mt-20">
+                  <div className="mt-8 lg:mt-20">
                     <RollingArrowLink
                       href={`/projects/${project.slug}`}
                       label="VIEW DETAILS"
@@ -141,7 +141,7 @@ export function ProjectsSection() {
                 </div>
 
                 {/* Right Media Panel */}
-                <div className="relative rounded-[12px] overflow-hidden min-h-[300px] lg:min-h-[494px] bg-[#161616] border border-white/[0.08]">
+                <div className="relative rounded-[12px] overflow-hidden min-h-[260px] lg:min-h-[494px] bg-[#161616] border border-white/[0.08]">
                   <Image
                     src={project.image}
                     alt={project.name}

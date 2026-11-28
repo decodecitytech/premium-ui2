@@ -86,7 +86,7 @@ export function ServicesSection({
   return (
     <section
       ref={sectionRef}
-      className="bg-[#f2f2f2] py-24 md:py-[120px] overflow-x-clip"
+      className="bg-[#f2f2f2] py-16 md:py-[120px] overflow-x-clip"
     >
       <div className="vektor-container">
         <SectionHeader
@@ -94,10 +94,10 @@ export function ServicesSection({
           caption="OUR SERVICES"
         />
 
-        <div className="max-w-[996px] mb-16 md:mb-20">
+        <div className="max-w-[996px] mb-12 md:mb-20">
           <h2
             ref={titleRef}
-            className="text-[32px] sm:text-[38px] md:text-[44px] leading-[1.18] tracking-[-0.02em] font-medium text-[#979797] mb-10"
+            className="text-[26px] sm:text-[38px] md:text-[44px] leading-[1.22] md:leading-[1.18] tracking-[-0.02em] font-medium text-[#979797] mb-8 md:mb-10"
           >
             Vektor is a creative digital agency that builds distinctive brands
             and digital experiences for the modern world.
@@ -137,7 +137,7 @@ export function ServicesSection({
                 >
                   {/* Editorial Photography */}
                   <div
-                    className={`relative rounded-[8px] overflow-hidden min-h-[250px] md:min-h-[290px] bg-[#e9e8e4] ${
+                    className={`relative rounded-[8px] overflow-hidden min-h-[220px] md:min-h-[290px] bg-[#e9e8e4] ${
                       !isOdd ? "md:order-last" : ""
                     }`}
                   >

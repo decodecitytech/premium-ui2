@@ -193,19 +193,19 @@ export default function AboutPage() {
           </h2>
         </div>
 
-        <div className="relative z-10 mt-16 overflow-hidden">
-          <div className="flex w-max animate-marquee-trust gap-3 px-6">
+        <div className="relative z-10 mt-10 md:mt-16 overflow-hidden">
+          <div className="flex w-max animate-marquee-trust gap-3 px-4 md:px-6">
             {[...JOURNEY_ITEMS, ...JOURNEY_ITEMS].map((item, idx) => (
               <div
                 key={`${item.year}-${idx}`}
-                className="w-[340px] sm:w-[540px] bg-white text-[#252424] rounded-[12px] p-5 grid grid-cols-[1fr_160px] sm:grid-cols-[1fr_200px] gap-5 shrink-0"
+                className="w-[82vw] max-w-[320px] sm:max-w-none sm:w-[540px] bg-white text-[#252424] rounded-[12px] p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-[1fr_200px] gap-4 sm:gap-5 shrink-0"
               >
-                <div className="flex flex-col justify-between">
-                  <span className="text-[36px] sm:text-[44px] leading-none font-medium tracking-[-0.03em] text-[#252424]">
+                <div className="flex flex-col justify-between gap-4">
+                  <span className="text-[32px] sm:text-[44px] leading-none font-medium tracking-[-0.03em] text-[#252424]">
                     {item.year}
                   </span>
-                  <div className="border-t border-[#ececec] pt-4">
-                    <h3 className="text-[20px] font-medium mb-1.5">
+                  <div className="border-t border-[#ececec] pt-3 sm:pt-4">
+                    <h3 className="text-[19px] sm:text-[20px] font-medium mb-1.5">
                       {item.title}
                     </h3>
                     <p className="text-[14px] leading-[20px] text-[#717171]">
@@ -213,7 +213,7 @@ export default function AboutPage() {
                     </p>
                   </div>
                 </div>
-                <div className="relative h-48 sm:h-56 rounded-[8px] overflow-hidden bg-[#121212]">
+                <div className="relative h-40 sm:h-56 rounded-[8px] overflow-hidden bg-[#121212]">
                   <Image
                     src={item.image}
                     alt={item.title}
@@ -249,10 +249,10 @@ export default function AboutPage() {
               {TEAM.map((member) => (
                 <div
                   key={member.name}
-                  className="group bg-white border border-[#ececec] rounded-[12px] p-6 h-[320px] flex flex-col justify-between"
+                  className="group bg-white border border-[#ececec] rounded-[12px] p-5 sm:p-6 min-h-[240px] sm:h-[320px] flex flex-col justify-between gap-6"
                 >
                   <div className="flex items-start justify-between">
-                    <div className="w-[104px] h-[104px] rounded-[8px] overflow-hidden border border-[#ececec] origin-top-left transition-transform duration-500 ease-out group-hover:scale-125 bg-[#252424]">
+                    <div className="w-[88px] h-[88px] sm:w-[104px] sm:h-[104px] rounded-[8px] overflow-hidden border border-[#ececec] origin-top-left transition-transform duration-500 ease-out group-hover:scale-105 md:group-hover:scale-125 bg-[#252424]">
                       <Image
                         src={member.image}
                         alt={member.name}

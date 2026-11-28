@@ -29,9 +29,9 @@ export default function CareerPage() {
   return (
     <main className="bg-[#f2f2f2]">
       {/* Career Hero + Staggered Photo Marquee */}
-      <header className="pt-36 md:pt-44 pb-16 overflow-hidden">
-        <div className="vektor-container mb-16">
-          <h1 className="text-[40px] sm:text-[48px] md:text-[52px] leading-[1.12] tracking-[-0.03em] font-medium text-[#252424] text-center max-w-[520px] mx-auto">
+      <header className="pt-28 md:pt-44 pb-12 md:pb-16 overflow-hidden">
+        <div className="vektor-container mb-10 md:mb-16">
+          <h1 className="text-[32px] sm:text-[48px] md:text-[52px] leading-[1.14] md:leading-[1.12] tracking-[-0.03em] font-medium text-[#252424] text-center max-w-[520px] mx-auto">
             Bring your ideas build something remarkable
           </h1>
         </div>

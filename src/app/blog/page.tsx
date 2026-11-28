@@ -24,7 +24,7 @@ function BlogGridCard({ post }: { post: BlogPost }) {
       <div
         onMouseMove={handleMouseMove}
         onMouseLeave={() => setHoverPos((prev) => ({ ...prev, active: false }))}
-        className="relative h-[280px] overflow-hidden bg-[#161616]"
+        className="relative h-[230px] md:h-[280px] overflow-hidden bg-[#161616]"
       >
         <Image
           src={post.image}
@@ -35,13 +35,17 @@ function BlogGridCard({ post }: { post: BlogPost }) {
           className="object-cover transition-transform duration-500 ease-out group-hover:scale-110"
         />
 
+        <span className="md:hidden absolute bottom-3 right-3 z-10 px-3 py-1.5 rounded-full bg-[#f84022] text-white font-mono text-[11px] uppercase tracking-wider shadow">
+          READ →
+        </span>
+
         <span
           style={{
             left: `${hoverPos.x}%`,
             top: `${hoverPos.y}%`,
             transform: `translate(-50%, -50%) scale(${hoverPos.active ? 1 : 0})`,
           }}
-          className="pointer-events-none absolute z-10 px-4 py-2 rounded-full bg-[#f84022] text-white font-mono text-[12px] uppercase tracking-wider shadow-lg transition-transform duration-200 ease-out whitespace-nowrap"
+          className="hidden md:inline-block pointer-events-none absolute z-10 px-4 py-2 rounded-full bg-[#f84022] text-white font-mono text-[12px] uppercase tracking-wider shadow-lg transition-transform duration-200 ease-out whitespace-nowrap"
         >
           READ MORE
         </span>
@@ -65,9 +69,9 @@ function BlogGridCard({ post }: { post: BlogPost }) {
 export default function BlogPage() {
   return (
     <main className="bg-[#f2f2f2]">
-      <header className="pt-36 md:pt-44 pb-16">
+      <header className="pt-28 md:pt-44 pb-10 md:pb-16">
         <div className="vektor-container">
-          <h1 className="text-[40px] sm:text-[48px] md:text-[52px] leading-[1.12] tracking-[-0.03em] font-medium text-[#252424] text-center max-w-[660px] mx-auto">
+          <h1 className="text-[32px] sm:text-[48px] md:text-[52px] leading-[1.14] md:leading-[1.12] tracking-[-0.03em] font-medium text-[#252424] text-center max-w-[660px] mx-auto">
             Ideas, insights, and creative perspectives worth exploring
           </h1>
         </div>

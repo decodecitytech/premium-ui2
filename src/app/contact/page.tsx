@@ -178,11 +178,11 @@ function ContactFormInner() {
 export default function ContactPage() {
   return (
     <main className="bg-[#f2f2f2]">
-      <section className="pt-36 md:pt-44 pb-20">
+      <section className="pt-28 md:pt-44 pb-16 md:pb-20">
         <div className="vektor-container">
-          <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.25fr] gap-12 lg:gap-20 items-stretch mb-24">
+          <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.25fr] gap-8 lg:gap-20 items-stretch mb-14 md:mb-24">
             {/* Left Tall Portrait */}
-            <div className="relative min-h-[380px] lg:min-h-[600px] rounded-[12px] overflow-hidden border border-[#ececec] bg-[#141416]">
+            <div className="relative min-h-[260px] sm:min-h-[380px] lg:min-h-[600px] rounded-[12px] overflow-hidden border border-[#ececec] bg-[#141416]">
               <Image
                 src="/images/service-1.jpg"
                 alt="Vektor Studio architectural glass space"

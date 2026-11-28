@@ -70,14 +70,14 @@ export function WhyChooseUsSection() {
   );
 
   return (
-    <section ref={wrapRef} className="bg-[#f2f2f2] py-24 md:py-[120px]">
+    <section ref={wrapRef} className="bg-[#f2f2f2] py-16 md:py-[120px]">
       <div className="vektor-container">
         <SectionHeader
           icon={<Award className="w-4 h-4" />}
           caption="WHY CHOOSE US"
         />
 
-        <h2 className="text-[34px] sm:text-[42px] md:text-[48px] leading-[1.16] tracking-[-0.02em] font-medium text-[#252424] text-center max-w-[540px] mx-auto mb-12 md:mb-14">
+        <h2 className="text-[30px] sm:text-[42px] md:text-[48px] leading-[1.16] tracking-[-0.02em] font-medium text-[#252424] text-center max-w-[540px] mx-auto mb-10 md:mb-14">
           The difference is how we work together
         </h2>
 
@@ -137,7 +137,7 @@ export function WhyChooseUsSection() {
             {/* Top Row: 3 Columns */}
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-2">
               {/* Card 1: Live Collaboration + 24/7 iPhone Chat Mockup */}
-              <div className="bg-white border border-[#ececec] rounded-[12px] p-7 min-h-[425px] flex flex-col justify-between relative overflow-hidden">
+              <div className="bg-white border border-[#ececec] rounded-[12px] p-6 md:p-7 min-h-[370px] md:min-h-[425px] flex flex-col justify-between relative overflow-hidden">
                 <div className="flex items-center justify-between relative z-10">
                   <div className="flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-[#46ca83] animate-pulse" />
@@ -344,7 +344,7 @@ export function WhyChooseUsSection() {
                   </h3>
                 </div>
 
-                <div className="relative flex items-center overflow-hidden bg-[#f8fbf9] px-4">
+                <div className="relative flex items-center overflow-hidden bg-[#f8fbf9] px-4 py-6 md:py-0">
                   <div className="flex w-max animate-marquee-trust items-center gap-10 text-[#1c6b43]/75">
                     {[0, 1, 2, 3, 4, 5, 0, 1, 2, 3, 4, 5].map(
                       (variant, i) => (
